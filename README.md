@@ -1,24 +1,24 @@
-# Привет! 👋 Меня зовут Мельников Александр Сергеевич
+# Hi! 👋 I'm Alexand Melnikov
 
-🎓 Я начинающий администратор баз данных, окончил колледж с отличием.
+🎓 Junior Database Administrator, graduated with honors.
 
-💻 Мои основные навыки:
+💻 My
 - SQL (PostgreSQL / MySQL)
-- Проектирование баз данных (ER-диаграммы, нормализация)
-- Разработка клиент-серверных приложений
+- Database design (ER diagrams, normalization)
+- Development of client-server applications
 - Git
 
-🚀 Мои проекты:
-- Система учета юридических услуг (дипломный проект)
-- SQL-практика
-- Мини-приложения с базой данных
+🚀 My projects
+- Legal Services Accounting System (graduation project)
+- SQL-practices
+- Mini client-server apps with DB
 
-📚 Сейчас изучаю:
-- Backend разработку
-- Оптимизацию SQL-запросов
+📚 I'm learning now:
+- Backend development
+- Optimization SQL-query
 
-📫 Как со мной связаться:
+📫 Feedback:
 - Email: tremito_c@mail.ru
 
-⚡ Цель:
-Получить позицию Junior DBA / Backend Developer
+⚡ Objective:
+Get a Junior DBA / Backend Developer position
