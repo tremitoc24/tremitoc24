@@ -1,16 +1,24 @@
-## Hi there 👋
+# Привет! 👋 Меня зовут Мельников Александр Сергеевич
 
-<!--
-**tremitoc24/tremitoc24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Я начинающий администратор баз данных, окончил колледж с отличием.
 
-Here are some ideas to get you started:
+💻 Мои основные навыки:
+- SQL (PostgreSQL / MySQL)
+- Проектирование баз данных (ER-диаграммы, нормализация)
+- Разработка клиент-серверных приложений
+- Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Мои проекты:
+- Система учета юридических услуг (дипломный проект)
+- SQL-практика
+- Мини-приложения с базой данных
+
+📚 Сейчас изучаю:
+- Backend разработку
+- Оптимизацию SQL-запросов
+
+📫 Как со мной связаться:
+- Email: tremito_c@mail.ru
+
+⚡ Цель:
+Получить позицию Junior DBA / Backend Developer
