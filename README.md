@@ -18,7 +18,7 @@
 - Optimization SQL-query
 
 📫 Feedback:
-- Email: tremito_c@mail.ru
+- Email: tremitoc1@email.com
 
 ⚡ Objective:
 Get a Junior DBA / Backend Developer position
